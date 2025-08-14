@@ -103,13 +103,12 @@ class _HomeState extends State<Home> {
               euro = snapshot.data?['results']['currencies']['EUR']['buy'];
 
               return SingleChildScrollView(
+                padding: EdgeInsets.all(16),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Padding(
-                      padding: const EdgeInsets.symmetric(vertical: 16),
-                      child: Icon(Icons.monetization_on, size: 150, color: Colors.amber),
-                    ),
+                    Icon(Icons.monetization_on, size: 150, color: Colors.amber),
+                    SizedBox(height: 24),
                     buildTextField(
                       'Reais',
                       'R\$ ',

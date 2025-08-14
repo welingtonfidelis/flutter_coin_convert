@@ -1,16 +1,4 @@
 # flutter_coin_convert
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="431" height="963" alt="Screenshot from 2025-08-14 14-04-48" src="https://github.com/user-attachments/assets/9f43d643-f609-4e78-8a3c-aafb3e56e205" />
+<img width="431" height="963" alt="Screenshot from 2025-08-14 14-04-38" src="https://github.com/user-attachments/assets/58d7e7e8-544d-4a0c-b024-7b26b95a9457" />
